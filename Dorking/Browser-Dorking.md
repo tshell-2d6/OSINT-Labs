@@ -27,7 +27,7 @@ As of 12/2026, this search narrows the number of our results down to just 666. F
 Now, there are many more variables to use to dork your Google searches. You can find more terms and variables for dorking on Google Chrome [here](https://cybelangel.com/blog/google-dorks-cheat-sheet-2026/).
 ## Bing
 To access Microsoft Bing, you can use any regular browser you want. You just have to change the search engine it uses. However, for this example we're
-going to use Mozilla Firefox. To change the search engine in Firefox, enter the search engine settings by going to **Settings > Search ** 
+going to use Mozilla Firefox. To change the search engine in Firefox, enter the search engine settings by going to ** Settings > Search ** 
 <!--https://www.exploit-db.com/google-hacking-database 
 https://support.microsoft.com/en-us/bing/advanced-search-keywords
 https://support.microsoft.com/en-us/bing/advanced-search-options
