@@ -27,7 +27,7 @@ As of 12/2026, this search narrows the number of our results down to just 666. F
 Now, there are many more variables to use to dork your Google searches. You can find more terms and variables for dorking on Google Chrome [here](https://cybelangel.com/blog/google-dorks-cheat-sheet-2026/).
 ## Bing
 To access Microsoft Bing, you can use any regular browser you want. You just have to change the search engine it uses. However, for this example we're
-going to use Mozilla Firefox. To change the search engine in Firefox, enter the search engine settings by going to ** Settings > Search** and select Bing as the search engine. While a lot of the search variables are similar to those in google, some may vary in terms of sysntax. An example would be like this: 
+going to use Mozilla Firefox. To change the search engine in Firefox, enter the search engine settings by going to **Settings > Search** and select Bing as the search engine. While a lot of the search variables are similar to those in google, some may vary in terms of sysntax. An example would be like this: 
 ```
 "Google Dorking" AND "OSINT" (Security)
 ```
