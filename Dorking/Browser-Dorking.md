@@ -27,11 +27,15 @@ As of 12/2026, this search narrows the number of our results down to just 666. F
 Now, there are many more variables to use to dork your Google searches. You can find more terms and variables for dorking on Google Chrome [here](https://cybelangel.com/blog/google-dorks-cheat-sheet-2026/).
 ## Bing
 To access Microsoft Bing, you can use any regular browser you want. You just have to change the search engine it uses. However, for this example we're
-going to use Mozilla Firefox. To change the search engine in Firefox, enter the search engine settings by going to ** Settings > Search ** 
+going to use Mozilla Firefox. To change the search engine in Firefox, enter the search engine settings by going to ** Settings > Search** and select Bing as the search engine. While a lot of the search variables are similar to those in google, some may vary in terms of sysntax. An example would be like this: 
+```
+"Google Dorking" AND "OSINT" (Security)
+```
+This search format will pull results that include the *Google Dorking* and *OSINT* terms, but leave out any webpages that have the word *Security*. There are plenty of other modifiers to use, and more to explore. You can find more keywords for bing [here](https://support.microsoft.com/en-us/bing/advanced-search-keywords), and more search options [here](https://support.microsoft.com/en-us/bing/advanced-search-options). 
+
+## Yandex
+
 <!--https://www.exploit-db.com/google-hacking-database 
-https://support.microsoft.com/en-us/bing/advanced-search-keywords
-https://support.microsoft.com/en-us/bing/advanced-search-options
-https://www.bruceclay.com/blog/bing-google-advanced-search-operators/
 https://support.google.com/websearch/answer/2466433?hl=en
 https://seosly.com/blog/yandex-search-operators/--> 
 
